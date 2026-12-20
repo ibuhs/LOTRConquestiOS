@@ -1,0 +1,13 @@
+{
+  "title": "The Lord of the Rings: Conquest",
+  "title_id": "45410852",
+  "version": "0.0.0.2",
+  "discs": {
+    "1": {
+      "media_id": "46B1AEB5",
+      "executables": {
+        "default.xex": "9bb8376bc7289957e1272960cc1eeb8d4061a02f17433d09e3d3df2f660b9ecf"
+      }
+    }
+  }
+}
